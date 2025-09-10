@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    height: 1024px;
+    background-image: url("./1.png");
+    padding: 30px;
+    background-size: cover;
+}
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+.wrapper{
+display: flex;
+justify-content: space-between;
+
+}
+.chap{
+    display: flex;
+    
+}
+ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    gap: 40px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+.btn{
+    border-radius: 15px;
+    padding: 5px 25px;
+    border: none;
+    transition: 0.3s;
+}
+a:hover{
+    color: red;
+}
+.btn:hover{
+    background-color:red;
+    color: white;
+}
+.logo{
+    display: flex;
+    text-align: center;
+}
+.nom2{
+    display: flex;
+    padding-top: 350px;
+    gap: 127px;
+    
+}
+.nom4{
+    background-color: rgba(0, 0, 0, 0.671);
+    color: white;
+    box-shadow: 5px 5px 10px orange;
+}
+.nom5{
+    background-color: rgba(0, 0, 0, 0.685);
+    color: white;
+    box-shadow: 5px 5px 10px orange;
+}
+.nom6{
+    background-color: rgba(0, 0, 0, 0.692);
+    color: white;
+    box-shadow: 5px 5px 10px orange;
+}
+.navbar8{
+    flex-direction: column;
+    background-color: black;
+    color: white;
+    
+    
+    
+}
+.nom11{
+    width: 500px;
+    height: 300px;
+
+}
+
+.nom8{
+    text-align: center;
+}
+.navbar9{
+    display: flex;
+    padding-top: 180px;
+    gap:70px;
+    padding: 40px;
+    
+}
+.umar01{
+    display: flex;
+    justify-content: center;
+    padding-top: 61px;
+}
+.navbar11{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    background-color: black;
+    color: white;
+    gap: 100px;
+    padding-bottom: 50px;
+}
+.navbar12{
+    padding: 20px;
+    gap: 20px;
+    background-color: orange;
+    
+}
+.shayx2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.nom20{
+margin: auto;
+padding: auto;
+}
